@@ -1,2 +1,2 @@
 # batch-hacker-tools
-hack tools
+hack tools all in releses
